@@ -1,0 +1,239 @@
+{
+  "week": "2026-12-14",
+  "end": "2026-12-20",
+  "bots": {
+    "8 a.m. picks": {
+      "bets": 11,
+      "won": 8,
+      "lost": 3,
+      "open": 0,
+      "profit": 0.11999999999999988,
+      "usd100": 9.04409700968598
+    },
+    "Day-before picks": {
+      "bets": 18,
+      "won": 12,
+      "lost": 6,
+      "open": 0,
+      "profit": -0.07000000000000017,
+      "usd100": 81.35794812057044
+    },
+    "Live bot": {
+      "bets": 21,
+      "won": 14,
+      "lost": 7,
+      "open": 0,
+      "profit": 35.49000000000001,
+      "usd100": 179.45463443300815
+    }
+  },
+  "running": {
+    "8 a.m. picks": {
+      "n": 50,
+      "actual": -0.09294069781215543,
+      "profit": -1.5500000000000003,
+      "usd100": -464.70348906077714,
+      "expected": 0.03483028328192158,
+      "band": [
+        -0.13627555357946133,
+        0.2059361201433045
+      ],
+      "status": "Behind, but within luck"
+    },
+    "Day-before picks": {
+      "n": 111,
+      "actual": -0.13515169269335975,
+      "profit": -8.92,
+      "usd100": -1500.1837888962932,
+      "expected": 0.06840236909582487,
+      "band": [
+        -0.0739239150724848,
+        0.21072865326413454
+      ],
+      "status": "Behind the backtest"
+    },
+    "Live bot": {
+      "n": 71,
+      "actual": 0.03717615796126628,
+      "profit": 52.00000000000001,
+      "usd100": 263.95072152499057,
+      "expected": -0.04193627825818062,
+      "band": [
+        -0.19744656502195485,
+        0.11357400850559361
+      ],
+      "status": "On track"
+    }
+  },
+  "picks": [
+    {
+      "bot": "Day-before picks",
+      "date": "Wed Dec 16",
+      "city": "Trenton",
+      "label": "\u226451\u00b0",
+      "side": "YES",
+      "price": 0.28,
+      "won": true,
+      "usd100": 249.99999999999994,
+      "high": 51.0
+    },
+    {
+      "bot": "Live bot",
+      "date": "Fri Dec 18",
+      "city": "Austin",
+      "label": "68\u201369\u00b0",
+      "side": "NO",
+      "price": 0.4,
+      "won": true,
+      "usd100": 145.76530612244898,
+      "high": 70.0
+    },
+    {
+      "bot": "Live bot",
+      "date": "Fri Dec 18",
+      "city": "San Antonio",
+      "label": "66\u201367\u00b0",
+      "side": "NO",
+      "price": 0.52,
+      "won": true,
+      "usd100": 88.917004048583,
+      "high": 70.0
+    },
+    {
+      "bot": "8 a.m. picks",
+      "date": "Wed Dec 16",
+      "city": "Los Angeles (LAX)",
+      "label": "75\u201376\u00b0",
+      "side": "NO",
+      "price": 0.36,
+      "won": false,
+      "usd100": -105.55555555555556,
+      "high": 76.0
+    },
+    {
+      "bot": "Day-before picks",
+      "date": "Mon Dec 14",
+      "city": "Seattle",
+      "label": "54\u201355\u00b0",
+      "side": "YES",
+      "price": 0.36,
+      "won": false,
+      "usd100": -105.55555555555556,
+      "high": 53.0
+    },
+    {
+      "bot": "Live bot",
+      "date": "Mon Dec 14",
+      "city": "Los Angeles (LAX)",
+      "label": "72\u201373\u00b0",
+      "side": "NO",
+      "price": 0.39,
+      "won": false,
+      "usd100": -104.27350427350426,
+      "high": 73.0
+    }
+  ],
+  "changes": [],
+  "drift": {
+    "8 a.m. picks": {
+      "n": 49,
+      "ret": -0.09738846715526063,
+      "expected": 0.03483028328192158
+    },
+    "Day-before picks": {
+      "n": 108,
+      "ret": -0.14504650678511977,
+      "expected": 0.06840236909582487
+    },
+    "Live bot": {
+      "n": 68,
+      "ret": 0.04386593504444719,
+      "expected": -0.04193627825818062
+    }
+  },
+  "health": [],
+  "health_notes": [
+    "Checked Mon Dec 14 to Sun Dec 20. The live bot completed 551 ten-minute checks."
+  ],
+  "verdicts": {
+    "8 a.m. picks": {
+      "Austin": "unproven",
+      "Chicago (Midway)": "unproven",
+      "Denver": "unproven",
+      "Los Angeles (LAX)": "edge",
+      "Miami": "edge",
+      "New York (Central Park)": "unproven",
+      "Philadelphia": "unproven",
+      "Atlanta": "unproven",
+      "Boston": "edge",
+      "Dallas (DFW)": "unproven",
+      "Washington DC (DCA)": "unproven",
+      "Newark": "unproven",
+      "Houston (Hobby)": "unproven",
+      "Las Vegas": "unproven",
+      "Minneapolis": "unproven",
+      "New Orleans": "unproven",
+      "Oklahoma City": "unproven",
+      "Phoenix": "unproven",
+      "San Diego": "unproven",
+      "San Antonio": "unproven",
+      "Louisville": "unproven",
+      "Seattle": "unproven",
+      "San Francisco (SFO)": "unproven",
+      "Trenton": "unproven"
+    },
+    "Day-before picks": {
+      "Austin": "unproven",
+      "Chicago (Midway)": "unproven",
+      "Denver": "unproven",
+      "Los Angeles (LAX)": "edge",
+      "Miami": "edge",
+      "New York (Central Park)": "edge",
+      "Philadelphia": "unproven",
+      "Atlanta": "unproven",
+      "Boston": "unproven",
+      "Dallas (DFW)": "unproven",
+      "Washington DC (DCA)": "unproven",
+      "Newark": "unproven",
+      "Houston (Hobby)": "unproven",
+      "Las Vegas": "edge",
+      "Minneapolis": "unproven",
+      "New Orleans": "unproven",
+      "Oklahoma City": "unproven",
+      "Phoenix": "unproven",
+      "San Diego": "unproven",
+      "San Antonio": "unproven",
+      "Louisville": "unproven",
+      "Seattle": "unproven",
+      "San Francisco (SFO)": "unproven",
+      "Trenton": "unproven"
+    },
+    "Live bot": {
+      "Austin": "unproven",
+      "Chicago (Midway)": "unproven",
+      "Denver": "unproven",
+      "Los Angeles (LAX)": "unproven",
+      "Miami": "unproven",
+      "New York (Central Park)": "unproven",
+      "Philadelphia": "unproven",
+      "Atlanta": "unproven",
+      "Boston": "unproven",
+      "Dallas (DFW)": "unproven",
+      "Washington DC (DCA)": "unproven",
+      "Newark": "unproven",
+      "Houston (Hobby)": "unproven",
+      "Las Vegas": "unproven",
+      "Minneapolis": "unproven",
+      "New Orleans": "unproven",
+      "Oklahoma City": "unproven",
+      "Phoenix": "unproven",
+      "San Diego": "unproven",
+      "San Antonio": "unproven",
+      "Louisville": "unproven",
+      "Seattle": "unproven",
+      "San Francisco (SFO)": "unproven",
+      "Trenton": "unproven"
+    }
+  },
+  "generated": "2026-12-21T16:16-05:00"
+}
